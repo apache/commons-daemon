@@ -48,7 +48,7 @@
       <!-- ADD -->
       <action type="add" dev="ggregory" due-to="Mohd Irshad, Gary Gregory">Add unit test for DaemonInitException.getMessageWithCause (#318).</action>
       <!-- UPDATE -->
-      <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.apache.commons:commons-parent from 101 to 107.</action>
+      <action type="update" dev="ggregory" due-to="Gary Gregory">Bump org.apache.commons:commons-parent from 101 to 108.</action>
     </release>
     <release version="1.6.1" date="2026-06-03" description="Bug fix release">
       <!-- FIX -->
